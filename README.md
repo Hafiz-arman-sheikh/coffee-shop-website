@@ -2,7 +2,7 @@
 
 A responsive, multi-page coffee shop website built with HTML, CSS, and JavaScript.
 
-**[Live demo](https://coffeewalaai.netlify.app/)** · **[Source code](https://github.com/Hafiz-arman-sheikh/coffee-shop-website)**
+**[Live demo](https://coffeewalaai.netlify.app/)** (verified loading 2026-12-04) · **[Source code](https://github.com/Hafiz-arman-sheikh/coffee-shop-website)**
 
 ## What it includes
 
@@ -11,6 +11,7 @@ A responsive, multi-page coffee shop website built with HTML, CSS, and JavaScrip
 - Smooth scrolling and scroll animations
 - Buy Now modal and front-end order form
 - Contact form interface
+- Meta descriptions and a favicon on every page
 
 The forms are front-end interfaces. This repository does not claim payment processing or a production order backend.
 
@@ -32,10 +33,10 @@ cd coffee-shop-website
 | File or folder | Purpose |
 | --- | --- |
 | `index.html` | Main entry page |
-| `home.html` | Exact duplicate of `index.html`; no page links to it (kept only for compatibility) |
 | `machine.html` | Coffee machines page |
 | `packaging.html` | Packaging page |
 | `contact.html` | Contact page |
+| `favicon.svg` | Site favicon |
 | `styles.css` | Shared styling |
 | `script.js` | Shared JavaScript |
 | `assets/` | Site assets |
@@ -50,7 +51,8 @@ For a static host, publish the repository root containing `index.html`. Keep the
 
 - The Buy Now / order and contact forms are front-end demos: submitting one shows a confirmation message but sends nothing anywhere. There is no payment processing or order backend.
 - The contact page lists the phone/WhatsApp number as "To be confirmed" until the real business number is provided.
-- `home.html` is an exact duplicate of `index.html` and is not linked from any page.
+- `home.html` (a byte-identical duplicate of `index.html`, linked from no page) was removed on 2026-12-04; `index.html` is the homepage.
+- `assets/coffee-hero.png.png` keeps its doubled file extension (cosmetic only — the file exists and the hero background loads; renaming it would need the image re-uploaded).
 
 ## Preview
 

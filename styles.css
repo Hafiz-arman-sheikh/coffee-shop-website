@@ -249,23 +249,6 @@ button {
     background-size: cover;
 }
 
-/* .hero::after {
-    content    content: "";
-
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-
-    height: 140px;
-
-    background:
-        linear-gradient(
-            transparent,
-            var(--black)
-        );
-} */
-
 .hero-content {
     position: relative;
     z-index: 2;
@@ -909,17 +892,6 @@ footer {
     .nav-links.open {
         display: flex;
     }
-/* 
-    .hero {
-    min-height: 700px;
-
-    background-image: url("assets/coffee-hero.png.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-} */
-
 
     .hero::before {
         content: "";
