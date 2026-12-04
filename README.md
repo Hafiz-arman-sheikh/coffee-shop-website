@@ -32,7 +32,7 @@ cd coffee-shop-website
 | File or folder | Purpose |
 | --- | --- |
 | `index.html` | Main entry page |
-| `home.html` | Additional home page file |
+| `home.html` | Exact duplicate of `index.html`; no page links to it (kept only for compatibility) |
 | `machine.html` | Coffee machines page |
 | `packaging.html` | Packaging page |
 | `contact.html` | Contact page |
@@ -45,6 +45,12 @@ cd coffee-shop-website
 No package installation or build step is required. For a local HTTP preview, open the project folder in VS Code and use Live Server on `index.html`.
 
 For a static host, publish the repository root containing `index.html`. Keep the HTML files, CSS, JavaScript, and `assets/` folder together so relative file paths continue to work.
+
+## Known limitations
+
+- The Buy Now / order and contact forms are front-end demos: submitting one shows a confirmation message but sends nothing anywhere. There is no payment processing or order backend.
+- The contact page lists the phone/WhatsApp number as "To be confirmed" until the real business number is provided.
+- `home.html` is an exact duplicate of `index.html` and is not linked from any page.
 
 ## Preview
 
