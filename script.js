@@ -6,9 +6,28 @@ const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 
 if (menuButton && navLinks) {
+    menuButton.setAttribute("aria-expanded", "false");
+
     menuButton.addEventListener("click", function () {
 
-        navLinks.classList.toggle("open");
+        const isOpen = navLinks.classList.toggle("open");
+
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
+        );
+
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" && navLinks.classList.contains("open")) {
+            navLinks.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open menu");
+            menuButton.focus();
+        }
 
     });
 }
@@ -46,6 +65,8 @@ allLinks.forEach(function (link) {
                 });
 
                 navLinks?.classList.remove("open");
+                menuButton?.setAttribute("aria-expanded", "false");
+                menuButton?.setAttribute("aria-label", "Open menu");
 
             }
 
