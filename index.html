@@ -25,7 +25,7 @@
     <button class="menu-button" aria-label="Open menu">☰</button>
 
     <nav class="nav-links">
-        <a href="index.html" class="active">Home</a>
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="machine.html">Machine</a>
         <a href="packaging.html">Packaging</a>
         <a href="contact.html">Contact</a>
@@ -126,7 +126,7 @@
             <article class="product-card reveal">
 
                 <div class="card-number">01</div>
-                <div class="card-icon">♨</div>
+                <div class="card-icon" aria-hidden="true">♨</div>
 
                 <h3>Espresso Machines</h3>
 
@@ -151,7 +151,7 @@
             <article class="product-card reveal">
 
                 <div class="card-number">02</div>
-                <div class="card-icon">▤</div>
+                <div class="card-icon" aria-hidden="true">▤</div>
 
                 <h3>Custom Packaging</h3>
 
@@ -176,7 +176,7 @@
             <article class="product-card reveal">
 
                 <div class="card-number">03</div>
-                <div class="card-icon">✦</div>
+                <div class="card-icon" aria-hidden="true">✦</div>
 
                 <h3>House Roast</h3>
 
@@ -225,7 +225,7 @@
 
     <div class="modal-background" data-close-modal></div>
 
-    <div class="modal-box">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
 
         <button class="modal-close"
                 data-close-modal
@@ -235,7 +235,7 @@
 
         <p class="small-heading">QUICK ORDER</p>
 
-        <h2>
+        <h2 id="modal-title">
             Buy <span id="modal-product">Coffee</span>
         </h2>
 
@@ -249,14 +249,14 @@
 
             <label>
                 Full Name
-                <input type="text"
+                <input type="text" name="full-name" autocomplete="name"
                        placeholder="Your name"
                        required>
             </label>
 
             <label>
                 Phone Number
-                <input type="tel"
+                <input type="tel" name="phone" autocomplete="tel" inputmode="tel"
                        placeholder="03XX XXXXXXX"
                        required>
             </label>
@@ -264,7 +264,7 @@
             <label>
                 Quantity
 
-                <select>
+                <select name="quantity">
                     <option value="1">1</option>
                     <option value="2">2</option>
                     <option value="3">3</option>
@@ -287,7 +287,7 @@
 
 </div>
 
-<div class="toast"></div>
+<div class="toast" role="status" aria-live="polite"></div>
 
 <script src="script.js"></script>
 
